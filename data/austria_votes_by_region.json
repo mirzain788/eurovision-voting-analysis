@@ -1,0 +1,38 @@
+[
+  {
+    "region":"Southern Europe",
+    "points":83
+  },
+  {
+    "region":"Southeastern Europe",
+    "points":77
+  },
+  {
+    "region":"Western Europe",
+    "points":70
+  },
+  {
+    "region":"Northern Europe",
+    "points":63
+  },
+  {
+    "region":"Central Europe",
+    "points":49
+  },
+  {
+    "region":"Other",
+    "points":32
+  },
+  {
+    "region":"Caucasus",
+    "points":30
+  },
+  {
+    "region":"Non-Europe",
+    "points":14
+  },
+  {
+    "region":"Eastern Europe",
+    "points":7
+  }
+]

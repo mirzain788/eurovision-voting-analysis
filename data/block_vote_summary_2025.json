@@ -1,0 +1,47 @@
+[
+  {
+    "block":"Caucasus",
+    "votes_given":348,
+    "votes_received":50
+  },
+  {
+    "block":"Central Europe",
+    "votes_given":580,
+    "votes_received":815
+  },
+  {
+    "block":"Eastern Europe",
+    "votes_given":116,
+    "votes_received":210
+  },
+  {
+    "block":"Non-Europe",
+    "votes_given":116,
+    "votes_received":333
+  },
+  {
+    "block":"Northern Europe",
+    "votes_given":580,
+    "votes_received":716
+  },
+  {
+    "block":"Other",
+    "votes_given":348,
+    "votes_received":470
+  },
+  {
+    "block":"Southeastern Europe",
+    "votes_given":580,
+    "votes_received":204
+  },
+  {
+    "block":"Southern Europe",
+    "votes_given":812,
+    "votes_received":891
+  },
+  {
+    "block":"Western Europe",
+    "votes_given":696,
+    "votes_received":487
+  }
+]

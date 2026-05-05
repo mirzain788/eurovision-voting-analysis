@@ -1,0 +1,911 @@
+from_country_code,from_country_name,from_block,to_country_code,to_country_name,to_block,points
+AL,Albania,Southeastern Europe,AT,Austria,Central Europe,13
+AM,Armenia,Caucasus,AT,Austria,Central Europe,15
+AZ,Azerbaijan,Caucasus,AT,Austria,Central Europe,10
+BE,Belgium,Western Europe,AT,Austria,Central Europe,15
+HR,Croatia,Southeastern Europe,AT,Austria,Central Europe,15
+CY,Cyprus,Southern Europe,AT,Austria,Central Europe,13
+CZ,Czechia,Central Europe,AT,Austria,Central Europe,4
+DK,Denmark,Northern Europe,AT,Austria,Central Europe,8
+EE,Estonia,Other,AT,Austria,Central Europe,7
+FI,Finland,Northern Europe,AT,Austria,Central Europe,19
+FR,France,Western Europe,AT,Austria,Central Europe,6
+GE,Georgia,Caucasus,AT,Austria,Central Europe,5
+DE,Germany,Central Europe,AT,Austria,Central Europe,18
+GR,Greece,Southern Europe,AT,Austria,Central Europe,20
+IS,Iceland,Northern Europe,AT,Austria,Central Europe,11
+IE,Ireland,Western Europe,AT,Austria,Central Europe,16
+IL,Israel,Non-Europe,AT,Austria,Central Europe,14
+IT,Italy,Southern Europe,AT,Austria,Central Europe,4
+LV,Latvia,Other,AT,Austria,Central Europe,16
+LT,Lithuania,Other,AT,Austria,Central Europe,9
+LU,Luxembourg,Western Europe,AT,Austria,Central Europe,10
+MT,Malta,Southern Europe,AT,Austria,Central Europe,17
+ME,Montenegro,Southeastern Europe,AT,Austria,Central Europe,11
+NL,Netherlands,Western Europe,AT,Austria,Central Europe,15
+NO,Norway,Northern Europe,AT,Austria,Central Europe,13
+PL,Poland,Central Europe,AT,Austria,Central Europe,14
+PT,Portugal,Southern Europe,AT,Austria,Central Europe,13
+SM,San Marino,Southern Europe,AT,Austria,Central Europe,5
+RS,Serbia,Southeastern Europe,AT,Austria,Central Europe,18
+SI,Slovenia,Southeastern Europe,AT,Austria,Central Europe,20
+ES,Spain,Southern Europe,AT,Austria,Central Europe,11
+SE,Sweden,Northern Europe,AT,Austria,Central Europe,12
+CH,Switzerland,Central Europe,AT,Austria,Central Europe,13
+UA,Ukraine,Eastern Europe,AT,Austria,Central Europe,7
+GB,United Kingdom,Western Europe,AT,Austria,Central Europe,8
+AL,Albania,Southeastern Europe,IL,Israel,Non-Europe,12
+AM,Armenia,Caucasus,IL,Israel,Non-Europe,0
+AT,Austria,Central Europe,IL,Israel,Non-Europe,7
+AZ,Azerbaijan,Caucasus,IL,Israel,Non-Europe,24
+BE,Belgium,Western Europe,IL,Israel,Non-Europe,12
+HR,Croatia,Southeastern Europe,IL,Israel,Non-Europe,6
+CY,Cyprus,Southern Europe,IL,Israel,Non-Europe,15
+CZ,Czechia,Central Europe,IL,Israel,Non-Europe,10
+DK,Denmark,Northern Europe,IL,Israel,Non-Europe,11
+EE,Estonia,Other,IL,Israel,Non-Europe,2
+FI,Finland,Northern Europe,IL,Israel,Non-Europe,12
+FR,France,Western Europe,IL,Israel,Non-Europe,19
+GE,Georgia,Caucasus,IL,Israel,Non-Europe,8
+DE,Germany,Central Europe,IL,Israel,Non-Europe,15
+GR,Greece,Southern Europe,IL,Israel,Non-Europe,8
+IS,Iceland,Northern Europe,IL,Israel,Non-Europe,4
+IE,Ireland,Western Europe,IL,Israel,Non-Europe,17
+IT,Italy,Southern Europe,IL,Israel,Non-Europe,8
+LV,Latvia,Other,IL,Israel,Non-Europe,7
+LT,Lithuania,Other,IL,Israel,Non-Europe,3
+LU,Luxembourg,Western Europe,IL,Israel,Non-Europe,13
+MT,Malta,Southern Europe,IL,Israel,Non-Europe,5
+ME,Montenegro,Southeastern Europe,IL,Israel,Non-Europe,7
+NL,Netherlands,Western Europe,IL,Israel,Non-Europe,17
+NO,Norway,Northern Europe,IL,Israel,Non-Europe,10
+PL,Poland,Central Europe,IL,Israel,Non-Europe,0
+PT,Portugal,Southern Europe,IL,Israel,Non-Europe,12
+SM,San Marino,Southern Europe,IL,Israel,Non-Europe,10
+RS,Serbia,Southeastern Europe,IL,Israel,Non-Europe,2
+SI,Slovenia,Southeastern Europe,IL,Israel,Non-Europe,6
+ES,Spain,Southern Europe,IL,Israel,Non-Europe,12
+SE,Sweden,Northern Europe,IL,Israel,Non-Europe,12
+CH,Switzerland,Central Europe,IL,Israel,Non-Europe,12
+UA,Ukraine,Eastern Europe,IL,Israel,Non-Europe,3
+GB,United Kingdom,Western Europe,IL,Israel,Non-Europe,12
+AL,Albania,Southeastern Europe,EE,Estonia,Other,5
+AM,Armenia,Caucasus,EE,Estonia,Other,14
+AT,Austria,Central Europe,EE,Estonia,Other,11
+AZ,Azerbaijan,Caucasus,EE,Estonia,Other,15
+BE,Belgium,Western Europe,EE,Estonia,Other,12
+HR,Croatia,Southeastern Europe,EE,Estonia,Other,17
+CY,Cyprus,Southern Europe,EE,Estonia,Other,7
+CZ,Czechia,Central Europe,EE,Estonia,Other,6
+DK,Denmark,Northern Europe,EE,Estonia,Other,6
+FI,Finland,Northern Europe,EE,Estonia,Other,12
+FR,France,Western Europe,EE,Estonia,Other,0
+GE,Georgia,Caucasus,EE,Estonia,Other,8
+DE,Germany,Central Europe,EE,Estonia,Other,4
+GR,Greece,Southern Europe,EE,Estonia,Other,8
+IS,Iceland,Northern Europe,EE,Estonia,Other,10
+IE,Ireland,Western Europe,EE,Estonia,Other,6
+IL,Israel,Non-Europe,EE,Estonia,Other,10
+IT,Italy,Southern Europe,EE,Estonia,Other,17
+LV,Latvia,Other,EE,Estonia,Other,13
+LT,Lithuania,Other,EE,Estonia,Other,17
+LU,Luxembourg,Western Europe,EE,Estonia,Other,8
+MT,Malta,Southern Europe,EE,Estonia,Other,15
+ME,Montenegro,Southeastern Europe,EE,Estonia,Other,10
+NL,Netherlands,Western Europe,EE,Estonia,Other,8
+NO,Norway,Northern Europe,EE,Estonia,Other,11
+PL,Poland,Central Europe,EE,Estonia,Other,10
+PT,Portugal,Southern Europe,EE,Estonia,Other,4
+SM,San Marino,Southern Europe,EE,Estonia,Other,14
+RS,Serbia,Southeastern Europe,EE,Estonia,Other,15
+SI,Slovenia,Southeastern Europe,EE,Estonia,Other,14
+ES,Spain,Southern Europe,EE,Estonia,Other,7
+SE,Sweden,Northern Europe,EE,Estonia,Other,8
+CH,Switzerland,Central Europe,EE,Estonia,Other,7
+UA,Ukraine,Eastern Europe,EE,Estonia,Other,7
+GB,United Kingdom,Western Europe,EE,Estonia,Other,9
+AL,Albania,Southeastern Europe,SE,Sweden,Northern Europe,6
+AM,Armenia,Caucasus,SE,Sweden,Northern Europe,12
+AT,Austria,Central Europe,SE,Sweden,Northern Europe,9
+AZ,Azerbaijan,Caucasus,SE,Sweden,Northern Europe,3
+BE,Belgium,Western Europe,SE,Sweden,Northern Europe,10
+HR,Croatia,Southeastern Europe,SE,Sweden,Northern Europe,11
+CY,Cyprus,Southern Europe,SE,Sweden,Northern Europe,2
+CZ,Czechia,Central Europe,SE,Sweden,Northern Europe,7
+DK,Denmark,Northern Europe,SE,Sweden,Northern Europe,19
+EE,Estonia,Other,SE,Sweden,Northern Europe,20
+FI,Finland,Northern Europe,SE,Sweden,Northern Europe,22
+FR,France,Western Europe,SE,Sweden,Northern Europe,0
+GE,Georgia,Caucasus,SE,Sweden,Northern Europe,1
+DE,Germany,Central Europe,SE,Sweden,Northern Europe,9
+GR,Greece,Southern Europe,SE,Sweden,Northern Europe,8
+IS,Iceland,Northern Europe,SE,Sweden,Northern Europe,22
+IE,Ireland,Western Europe,SE,Sweden,Northern Europe,7
+IL,Israel,Non-Europe,SE,Sweden,Northern Europe,2
+IT,Italy,Southern Europe,SE,Sweden,Northern Europe,5
+LV,Latvia,Other,SE,Sweden,Northern Europe,8
+LT,Lithuania,Other,SE,Sweden,Northern Europe,5
+LU,Luxembourg,Western Europe,SE,Sweden,Northern Europe,7
+MT,Malta,Southern Europe,SE,Sweden,Northern Europe,2
+ME,Montenegro,Southeastern Europe,SE,Sweden,Northern Europe,5
+NL,Netherlands,Western Europe,SE,Sweden,Northern Europe,15
+NO,Norway,Northern Europe,SE,Sweden,Northern Europe,22
+PL,Poland,Central Europe,SE,Sweden,Northern Europe,8
+PT,Portugal,Southern Europe,SE,Sweden,Northern Europe,4
+SM,San Marino,Southern Europe,SE,Sweden,Northern Europe,1
+RS,Serbia,Southeastern Europe,SE,Sweden,Northern Europe,7
+SI,Slovenia,Southeastern Europe,SE,Sweden,Northern Europe,11
+ES,Spain,Southern Europe,SE,Sweden,Northern Europe,5
+CH,Switzerland,Central Europe,SE,Sweden,Northern Europe,15
+UA,Ukraine,Eastern Europe,SE,Sweden,Northern Europe,4
+GB,United Kingdom,Western Europe,SE,Sweden,Northern Europe,7
+AL,Albania,Southeastern Europe,IT,Italy,Southern Europe,10
+AM,Armenia,Caucasus,IT,Italy,Southern Europe,0
+AT,Austria,Central Europe,IT,Italy,Southern Europe,10
+AZ,Azerbaijan,Caucasus,IT,Italy,Southern Europe,10
+BE,Belgium,Western Europe,IT,Italy,Southern Europe,6
+HR,Croatia,Southeastern Europe,IT,Italy,Southern Europe,18
+CY,Cyprus,Southern Europe,IT,Italy,Southern Europe,3
+CZ,Czechia,Central Europe,IT,Italy,Southern Europe,3
+DK,Denmark,Northern Europe,IT,Italy,Southern Europe,8
+EE,Estonia,Other,IT,Italy,Southern Europe,11
+FI,Finland,Northern Europe,IT,Italy,Southern Europe,0
+FR,France,Western Europe,IT,Italy,Southern Europe,9
+GE,Georgia,Caucasus,IT,Italy,Southern Europe,12
+DE,Germany,Central Europe,IT,Italy,Southern Europe,7
+GR,Greece,Southern Europe,IT,Italy,Southern Europe,4
+IS,Iceland,Northern Europe,IT,Italy,Southern Europe,2
+IE,Ireland,Western Europe,IT,Italy,Southern Europe,0
+IL,Israel,Non-Europe,IT,Italy,Southern Europe,3
+LV,Latvia,Other,IT,Italy,Southern Europe,2
+LT,Lithuania,Other,IT,Italy,Southern Europe,16
+LU,Luxembourg,Western Europe,IT,Italy,Southern Europe,0
+MT,Malta,Southern Europe,IT,Italy,Southern Europe,12
+ME,Montenegro,Southeastern Europe,IT,Italy,Southern Europe,1
+NL,Netherlands,Western Europe,IT,Italy,Southern Europe,2
+NO,Norway,Northern Europe,IT,Italy,Southern Europe,0
+PL,Poland,Central Europe,IT,Italy,Southern Europe,8
+PT,Portugal,Southern Europe,IT,Italy,Southern Europe,20
+SM,San Marino,Southern Europe,IT,Italy,Southern Europe,15
+RS,Serbia,Southeastern Europe,IT,Italy,Southern Europe,0
+SI,Slovenia,Southeastern Europe,IT,Italy,Southern Europe,24
+ES,Spain,Southern Europe,IT,Italy,Southern Europe,4
+SE,Sweden,Northern Europe,IT,Italy,Southern Europe,1
+CH,Switzerland,Central Europe,IT,Italy,Southern Europe,20
+UA,Ukraine,Eastern Europe,IT,Italy,Southern Europe,15
+GB,United Kingdom,Western Europe,IT,Italy,Southern Europe,0
+AL,Albania,Southeastern Europe,GR,Greece,Southern Europe,18
+AM,Armenia,Caucasus,GR,Greece,Southern Europe,8
+AT,Austria,Central Europe,GR,Greece,Southern Europe,0
+AZ,Azerbaijan,Caucasus,GR,Greece,Southern Europe,0
+BE,Belgium,Western Europe,GR,Greece,Southern Europe,6
+HR,Croatia,Southeastern Europe,GR,Greece,Southern Europe,4
+CY,Cyprus,Southern Europe,GR,Greece,Southern Europe,24
+CZ,Czechia,Central Europe,GR,Greece,Southern Europe,0
+DK,Denmark,Northern Europe,GR,Greece,Southern Europe,0
+EE,Estonia,Other,GR,Greece,Southern Europe,0
+FI,Finland,Northern Europe,GR,Greece,Southern Europe,3
+FR,France,Western Europe,GR,Greece,Southern Europe,12
+GE,Georgia,Caucasus,GR,Greece,Southern Europe,5
+DE,Germany,Central Europe,GR,Greece,Southern Europe,16
+IS,Iceland,Northern Europe,GR,Greece,Southern Europe,0
+IE,Ireland,Western Europe,GR,Greece,Southern Europe,3
+IL,Israel,Non-Europe,GR,Greece,Southern Europe,19
+IT,Italy,Southern Europe,GR,Greece,Southern Europe,2
+LV,Latvia,Other,GR,Greece,Southern Europe,0
+LT,Lithuania,Other,GR,Greece,Southern Europe,0
+LU,Luxembourg,Western Europe,GR,Greece,Southern Europe,10
+MT,Malta,Southern Europe,GR,Greece,Southern Europe,10
+ME,Montenegro,Southeastern Europe,GR,Greece,Southern Europe,16
+NL,Netherlands,Western Europe,GR,Greece,Southern Europe,5
+NO,Norway,Northern Europe,GR,Greece,Southern Europe,0
+PL,Poland,Central Europe,GR,Greece,Southern Europe,4
+PT,Portugal,Southern Europe,GR,Greece,Southern Europe,1
+SM,San Marino,Southern Europe,GR,Greece,Southern Europe,12
+RS,Serbia,Southeastern Europe,GR,Greece,Southern Europe,14
+SI,Slovenia,Southeastern Europe,GR,Greece,Southern Europe,0
+ES,Spain,Southern Europe,GR,Greece,Southern Europe,0
+SE,Sweden,Northern Europe,GR,Greece,Southern Europe,3
+CH,Switzerland,Central Europe,GR,Greece,Southern Europe,7
+UA,Ukraine,Eastern Europe,GR,Greece,Southern Europe,0
+GB,United Kingdom,Western Europe,GR,Greece,Southern Europe,3
+AL,Albania,Southeastern Europe,FR,France,Western Europe,12
+AM,Armenia,Caucasus,FR,France,Western Europe,22
+AT,Austria,Central Europe,FR,France,Western Europe,6
+AZ,Azerbaijan,Caucasus,FR,France,Western Europe,2
+BE,Belgium,Western Europe,FR,France,Western Europe,8
+HR,Croatia,Southeastern Europe,FR,France,Western Europe,0
+CY,Cyprus,Southern Europe,FR,France,Western Europe,13
+CZ,Czechia,Central Europe,FR,France,Western Europe,8
+DK,Denmark,Northern Europe,FR,France,Western Europe,0
+EE,Estonia,Other,FR,France,Western Europe,6
+FI,Finland,Northern Europe,FR,France,Western Europe,8
+GE,Georgia,Caucasus,FR,France,Western Europe,0
+DE,Germany,Central Europe,FR,France,Western Europe,10
+GR,Greece,Southern Europe,FR,France,Western Europe,17
+IS,Iceland,Northern Europe,FR,France,Western Europe,4
+IE,Ireland,Western Europe,FR,France,Western Europe,8
+IL,Israel,Non-Europe,FR,France,Western Europe,4
+IT,Italy,Southern Europe,FR,France,Western Europe,0
+LV,Latvia,Other,FR,France,Western Europe,6
+LT,Lithuania,Other,FR,France,Western Europe,0
+LU,Luxembourg,Western Europe,FR,France,Western Europe,18
+MT,Malta,Southern Europe,FR,France,Western Europe,8
+ME,Montenegro,Southeastern Europe,FR,France,Western Europe,8
+NL,Netherlands,Western Europe,FR,France,Western Europe,2
+NO,Norway,Northern Europe,FR,France,Western Europe,2
+PL,Poland,Central Europe,FR,France,Western Europe,3
+PT,Portugal,Southern Europe,FR,France,Western Europe,5
+SM,San Marino,Southern Europe,FR,France,Western Europe,5
+RS,Serbia,Southeastern Europe,FR,France,Western Europe,12
+SI,Slovenia,Southeastern Europe,FR,France,Western Europe,3
+ES,Spain,Southern Europe,FR,France,Western Europe,9
+SE,Sweden,Northern Europe,FR,France,Western Europe,7
+CH,Switzerland,Central Europe,FR,France,Western Europe,12
+UA,Ukraine,Eastern Europe,FR,France,Western Europe,0
+GB,United Kingdom,Western Europe,FR,France,Western Europe,2
+AM,Armenia,Caucasus,AL,Albania,Southeastern Europe,3
+AT,Austria,Central Europe,AL,Albania,Southeastern Europe,6
+AZ,Azerbaijan,Caucasus,AL,Albania,Southeastern Europe,7
+BE,Belgium,Western Europe,AL,Albania,Southeastern Europe,7
+HR,Croatia,Southeastern Europe,AL,Albania,Southeastern Europe,10
+CY,Cyprus,Southern Europe,AL,Albania,Southeastern Europe,4
+CZ,Czechia,Central Europe,AL,Albania,Southeastern Europe,5
+DK,Denmark,Northern Europe,AL,Albania,Southeastern Europe,0
+EE,Estonia,Other,AL,Albania,Southeastern Europe,0
+FI,Finland,Northern Europe,AL,Albania,Southeastern Europe,4
+FR,France,Western Europe,AL,Albania,Southeastern Europe,22
+GE,Georgia,Caucasus,AL,Albania,Southeastern Europe,3
+DE,Germany,Central Europe,AL,Albania,Southeastern Europe,8
+GR,Greece,Southern Europe,AL,Albania,Southeastern Europe,14
+IS,Iceland,Northern Europe,AL,Albania,Southeastern Europe,0
+IE,Ireland,Western Europe,AL,Albania,Southeastern Europe,0
+IL,Israel,Non-Europe,AL,Albania,Southeastern Europe,0
+IT,Italy,Southern Europe,AL,Albania,Southeastern Europe,13
+LV,Latvia,Other,AL,Albania,Southeastern Europe,0
+LT,Lithuania,Other,AL,Albania,Southeastern Europe,0
+LU,Luxembourg,Western Europe,AL,Albania,Southeastern Europe,7
+MT,Malta,Southern Europe,AL,Albania,Southeastern Europe,4
+ME,Montenegro,Southeastern Europe,AL,Albania,Southeastern Europe,22
+NL,Netherlands,Western Europe,AL,Albania,Southeastern Europe,1
+NO,Norway,Northern Europe,AL,Albania,Southeastern Europe,0
+PL,Poland,Central Europe,AL,Albania,Southeastern Europe,9
+PT,Portugal,Southern Europe,AL,Albania,Southeastern Europe,6
+SM,San Marino,Southern Europe,AL,Albania,Southeastern Europe,8
+RS,Serbia,Southeastern Europe,AL,Albania,Southeastern Europe,4
+SI,Slovenia,Southeastern Europe,AL,Albania,Southeastern Europe,8
+ES,Spain,Southern Europe,AL,Albania,Southeastern Europe,4
+SE,Sweden,Northern Europe,AL,Albania,Southeastern Europe,10
+CH,Switzerland,Central Europe,AL,Albania,Southeastern Europe,10
+UA,Ukraine,Eastern Europe,AL,Albania,Southeastern Europe,0
+GB,United Kingdom,Western Europe,AL,Albania,Southeastern Europe,5
+AL,Albania,Southeastern Europe,UA,Ukraine,Eastern Europe,0
+AM,Armenia,Caucasus,UA,Ukraine,Eastern Europe,4
+AT,Austria,Central Europe,UA,Ukraine,Eastern Europe,0
+AZ,Azerbaijan,Caucasus,UA,Ukraine,Eastern Europe,12
+BE,Belgium,Western Europe,UA,Ukraine,Eastern Europe,0
+HR,Croatia,Southeastern Europe,UA,Ukraine,Eastern Europe,4
+CY,Cyprus,Southern Europe,UA,Ukraine,Eastern Europe,8
+CZ,Czechia,Central Europe,UA,Ukraine,Eastern Europe,12
+DK,Denmark,Northern Europe,UA,Ukraine,Eastern Europe,6
+EE,Estonia,Other,UA,Ukraine,Eastern Europe,6
+FI,Finland,Northern Europe,UA,Ukraine,Eastern Europe,2
+FR,France,Western Europe,UA,Ukraine,Eastern Europe,6
+GE,Georgia,Caucasus,UA,Ukraine,Eastern Europe,16
+DE,Germany,Central Europe,UA,Ukraine,Eastern Europe,3
+GR,Greece,Southern Europe,UA,Ukraine,Eastern Europe,0
+IS,Iceland,Northern Europe,UA,Ukraine,Eastern Europe,0
+IE,Ireland,Western Europe,UA,Ukraine,Eastern Europe,7
+IL,Israel,Non-Europe,UA,Ukraine,Eastern Europe,16
+IT,Italy,Southern Europe,UA,Ukraine,Eastern Europe,8
+LV,Latvia,Other,UA,Ukraine,Eastern Europe,6
+LT,Lithuania,Other,UA,Ukraine,Eastern Europe,9
+LU,Luxembourg,Western Europe,UA,Ukraine,Eastern Europe,0
+MT,Malta,Southern Europe,UA,Ukraine,Eastern Europe,0
+ME,Montenegro,Southeastern Europe,UA,Ukraine,Eastern Europe,6
+NL,Netherlands,Western Europe,UA,Ukraine,Eastern Europe,4
+NO,Norway,Northern Europe,UA,Ukraine,Eastern Europe,3
+PL,Poland,Central Europe,UA,Ukraine,Eastern Europe,12
+PT,Portugal,Southern Europe,UA,Ukraine,Eastern Europe,18
+SM,San Marino,Southern Europe,UA,Ukraine,Eastern Europe,8
+RS,Serbia,Southeastern Europe,UA,Ukraine,Eastern Europe,4
+SI,Slovenia,Southeastern Europe,UA,Ukraine,Eastern Europe,8
+ES,Spain,Southern Europe,UA,Ukraine,Eastern Europe,12
+SE,Sweden,Northern Europe,UA,Ukraine,Eastern Europe,9
+CH,Switzerland,Central Europe,UA,Ukraine,Eastern Europe,1
+GB,United Kingdom,Western Europe,UA,Ukraine,Eastern Europe,0
+AL,Albania,Southeastern Europe,CH,Switzerland,Central Europe,8
+AM,Armenia,Caucasus,CH,Switzerland,Central Europe,7
+AT,Austria,Central Europe,CH,Switzerland,Central Europe,0
+AZ,Azerbaijan,Caucasus,CH,Switzerland,Central Europe,1
+BE,Belgium,Western Europe,CH,Switzerland,Central Europe,8
+HR,Croatia,Southeastern Europe,CH,Switzerland,Central Europe,8
+CY,Cyprus,Southern Europe,CH,Switzerland,Central Europe,6
+CZ,Czechia,Central Europe,CH,Switzerland,Central Europe,0
+DK,Denmark,Northern Europe,CH,Switzerland,Central Europe,10
+EE,Estonia,Other,CH,Switzerland,Central Europe,12
+FI,Finland,Northern Europe,CH,Switzerland,Central Europe,6
+FR,France,Western Europe,CH,Switzerland,Central Europe,2
+GE,Georgia,Caucasus,CH,Switzerland,Central Europe,4
+DE,Germany,Central Europe,CH,Switzerland,Central Europe,7
+GR,Greece,Southern Europe,CH,Switzerland,Central Europe,6
+IS,Iceland,Northern Europe,CH,Switzerland,Central Europe,7
+IE,Ireland,Western Europe,CH,Switzerland,Central Europe,0
+IL,Israel,Non-Europe,CH,Switzerland,Central Europe,0
+IT,Italy,Southern Europe,CH,Switzerland,Central Europe,4
+LV,Latvia,Other,CH,Switzerland,Central Europe,8
+LT,Lithuania,Other,CH,Switzerland,Central Europe,3
+LU,Luxembourg,Western Europe,CH,Switzerland,Central Europe,8
+MT,Malta,Southern Europe,CH,Switzerland,Central Europe,2
+ME,Montenegro,Southeastern Europe,CH,Switzerland,Central Europe,7
+NL,Netherlands,Western Europe,CH,Switzerland,Central Europe,10
+NO,Norway,Northern Europe,CH,Switzerland,Central Europe,3
+PL,Poland,Central Europe,CH,Switzerland,Central Europe,12
+PT,Portugal,Southern Europe,CH,Switzerland,Central Europe,10
+SM,San Marino,Southern Europe,CH,Switzerland,Central Europe,10
+RS,Serbia,Southeastern Europe,CH,Switzerland,Central Europe,7
+SI,Slovenia,Southeastern Europe,CH,Switzerland,Central Europe,8
+ES,Spain,Southern Europe,CH,Switzerland,Central Europe,12
+SE,Sweden,Northern Europe,CH,Switzerland,Central Europe,10
+UA,Ukraine,Eastern Europe,CH,Switzerland,Central Europe,7
+GB,United Kingdom,Western Europe,CH,Switzerland,Central Europe,0
+AL,Albania,Southeastern Europe,MT,Malta,Southern Europe,0
+AM,Armenia,Caucasus,MT,Malta,Southern Europe,11
+AT,Austria,Central Europe,MT,Malta,Southern Europe,14
+AZ,Azerbaijan,Caucasus,MT,Malta,Southern Europe,5
+BE,Belgium,Western Europe,MT,Malta,Southern Europe,4
+HR,Croatia,Southeastern Europe,MT,Malta,Southern Europe,7
+CY,Cyprus,Southern Europe,MT,Malta,Southern Europe,0
+CZ,Czechia,Central Europe,MT,Malta,Southern Europe,3
+DK,Denmark,Northern Europe,MT,Malta,Southern Europe,11
+EE,Estonia,Other,MT,Malta,Southern Europe,20
+FR,France,Western Europe,MT,Malta,Southern Europe,0
+GE,Georgia,Caucasus,MT,Malta,Southern Europe,0
+DE,Germany,Central Europe,MT,Malta,Southern Europe,0
+GR,Greece,Southern Europe,MT,Malta,Southern Europe,0
+IS,Iceland,Northern Europe,MT,Malta,Southern Europe,6
+IE,Ireland,Western Europe,MT,Malta,Southern Europe,9
+IL,Israel,Non-Europe,MT,Malta,Southern Europe,1
+IT,Italy,Southern Europe,MT,Malta,Southern Europe,1
+LV,Latvia,Other,MT,Malta,Southern Europe,13
+LT,Lithuania,Other,MT,Malta,Southern Europe,0
+LU,Luxembourg,Western Europe,MT,Malta,Southern Europe,0
+MT,Malta,Southern Europe,MT,Malta,Southern Europe,13
+ME,Montenegro,Southeastern Europe,MT,Malta,Southern Europe,0
+NL,Netherlands,Western Europe,MT,Malta,Southern Europe,6
+NO,Norway,Northern Europe,MT,Malta,Southern Europe,14
+PL,Poland,Central Europe,MT,Malta,Southern Europe,1
+PT,Portugal,Southern Europe,MT,Malta,Southern Europe,0
+SM,San Marino,Southern Europe,MT,Malta,Southern Europe,0
+RS,Serbia,Southeastern Europe,MT,Malta,Southern Europe,6
+SI,Slovenia,Southeastern Europe,MT,Malta,Southern Europe,0
+ES,Spain,Southern Europe,MT,Malta,Southern Europe,6
+SE,Sweden,Northern Europe,MT,Malta,Southern Europe,16
+CH,Switzerland,Central Europe,MT,Malta,Southern Europe,3
+UA,Ukraine,Eastern Europe,MT,Malta,Southern Europe,0
+GB,United Kingdom,Western Europe,MT,Malta,Southern Europe,9
+AL,Albania,Southeastern Europe,PT,Portugal,Southern Europe,4
+AM,Armenia,Caucasus,PT,Portugal,Southern Europe,5
+AT,Austria,Central Europe,PT,Portugal,Southern Europe,5
+AZ,Azerbaijan,Caucasus,PT,Portugal,Southern Europe,3
+BE,Belgium,Western Europe,PT,Portugal,Southern Europe,8
+HR,Croatia,Southeastern Europe,PT,Portugal,Southern Europe,0
+CY,Cyprus,Southern Europe,PT,Portugal,Southern Europe,9
+CZ,Czechia,Central Europe,PT,Portugal,Southern Europe,7
+DK,Denmark,Northern Europe,PT,Portugal,Southern Europe,0
+EE,Estonia,Other,PT,Portugal,Southern Europe,5
+FI,Finland,Northern Europe,PT,Portugal,Southern Europe,0
+FR,France,Western Europe,PT,Portugal,Southern Europe,3
+GE,Georgia,Caucasus,PT,Portugal,Southern Europe,7
+DE,Germany,Central Europe,PT,Portugal,Southern Europe,0
+GR,Greece,Southern Europe,PT,Portugal,Southern Europe,14
+IS,Iceland,Northern Europe,PT,Portugal,Southern Europe,16
+IE,Ireland,Western Europe,PT,Portugal,Southern Europe,10
+IL,Israel,Non-Europe,PT,Portugal,Southern Europe,0
+IT,Italy,Southern Europe,PT,Portugal,Southern Europe,0
+LV,Latvia,Other,PT,Portugal,Southern Europe,0
+LT,Lithuania,Other,PT,Portugal,Southern Europe,9
+LU,Luxembourg,Western Europe,PT,Portugal,Southern Europe,7
+MT,Malta,Southern Europe,PT,Portugal,Southern Europe,0
+ME,Montenegro,Southeastern Europe,PT,Portugal,Southern Europe,2
+NO,Norway,Northern Europe,PT,Portugal,Southern Europe,10
+PL,Poland,Central Europe,PT,Portugal,Southern Europe,10
+PT,Portugal,Southern Europe,PT,Portugal,Southern Europe,8
+SM,San Marino,Southern Europe,PT,Portugal,Southern Europe,2
+RS,Serbia,Southeastern Europe,PT,Portugal,Southern Europe,0
+SI,Slovenia,Southeastern Europe,PT,Portugal,Southern Europe,4
+ES,Spain,Southern Europe,PT,Portugal,Southern Europe,10
+SE,Sweden,Northern Europe,PT,Portugal,Southern Europe,10
+CH,Switzerland,Central Europe,PT,Portugal,Southern Europe,7
+UA,Ukraine,Eastern Europe,PT,Portugal,Southern Europe,0
+GB,United Kingdom,Western Europe,PT,Portugal,Southern Europe,0
+AL,Albania,Southeastern Europe,DK,Denmark,Northern Europe,0
+AM,Armenia,Caucasus,DK,Denmark,Northern Europe,1
+AT,Austria,Central Europe,DK,Denmark,Northern Europe,4
+AZ,Azerbaijan,Caucasus,DK,Denmark,Northern Europe,0
+BE,Belgium,Western Europe,DK,Denmark,Northern Europe,7
+HR,Croatia,Southeastern Europe,DK,Denmark,Northern Europe,7
+CY,Cyprus,Southern Europe,DK,Denmark,Northern Europe,0
+CZ,Czechia,Central Europe,DK,Denmark,Northern Europe,0
+DK,Denmark,Northern Europe,DK,Denmark,Northern Europe,12
+EE,Estonia,Other,DK,Denmark,Northern Europe,11
+FI,Finland,Northern Europe,DK,Denmark,Northern Europe,3
+FR,France,Western Europe,DK,Denmark,Northern Europe,0
+GE,Georgia,Caucasus,DK,Denmark,Northern Europe,8
+DE,Germany,Central Europe,DK,Denmark,Northern Europe,0
+GR,Greece,Southern Europe,DK,Denmark,Northern Europe,0
+IS,Iceland,Northern Europe,DK,Denmark,Northern Europe,0
+IE,Ireland,Western Europe,DK,Denmark,Northern Europe,3
+IL,Israel,Non-Europe,DK,Denmark,Northern Europe,7
+IT,Italy,Southern Europe,DK,Denmark,Northern Europe,0
+LT,Lithuania,Other,DK,Denmark,Northern Europe,24
+LU,Luxembourg,Western Europe,DK,Denmark,Northern Europe,3
+MT,Malta,Southern Europe,DK,Denmark,Northern Europe,0
+ME,Montenegro,Southeastern Europe,DK,Denmark,Northern Europe,0
+NL,Netherlands,Western Europe,DK,Denmark,Northern Europe,3
+NO,Norway,Northern Europe,DK,Denmark,Northern Europe,6
+PL,Poland,Central Europe,DK,Denmark,Northern Europe,2
+PT,Portugal,Southern Europe,DK,Denmark,Northern Europe,7
+SM,San Marino,Southern Europe,DK,Denmark,Northern Europe,8
+RS,Serbia,Southeastern Europe,DK,Denmark,Northern Europe,1
+SI,Slovenia,Southeastern Europe,DK,Denmark,Northern Europe,0
+ES,Spain,Southern Europe,DK,Denmark,Northern Europe,0
+SE,Sweden,Northern Europe,DK,Denmark,Northern Europe,0
+CH,Switzerland,Central Europe,DK,Denmark,Northern Europe,0
+UA,Ukraine,Eastern Europe,DK,Denmark,Northern Europe,14
+GB,United Kingdom,Western Europe,DK,Denmark,Northern Europe,15
+AL,Albania,Southeastern Europe,NO,Norway,Northern Europe,0
+AM,Armenia,Caucasus,NO,Norway,Northern Europe,0
+AT,Austria,Central Europe,NO,Norway,Northern Europe,5
+AZ,Azerbaijan,Caucasus,NO,Norway,Northern Europe,4
+BE,Belgium,Western Europe,NO,Norway,Northern Europe,12
+HR,Croatia,Southeastern Europe,NO,Norway,Northern Europe,0
+CY,Cyprus,Southern Europe,NO,Norway,Northern Europe,4
+CZ,Czechia,Central Europe,NO,Norway,Northern Europe,8
+DK,Denmark,Northern Europe,NO,Norway,Northern Europe,7
+EE,Estonia,Other,NO,Norway,Northern Europe,2
+FI,Finland,Northern Europe,NO,Norway,Northern Europe,0
+FR,France,Western Europe,NO,Norway,Northern Europe,8
+GE,Georgia,Caucasus,NO,Norway,Northern Europe,0
+DE,Germany,Central Europe,NO,Norway,Northern Europe,9
+GR,Greece,Southern Europe,NO,Norway,Northern Europe,0
+IS,Iceland,Northern Europe,NO,Norway,Northern Europe,12
+IE,Ireland,Western Europe,NO,Norway,Northern Europe,12
+IL,Israel,Non-Europe,NO,Norway,Northern Europe,1
+IT,Italy,Southern Europe,NO,Norway,Northern Europe,3
+LV,Latvia,Other,NO,Norway,Northern Europe,0
+LT,Lithuania,Other,NO,Norway,Northern Europe,0
+LU,Luxembourg,Western Europe,NO,Norway,Northern Europe,3
+MT,Malta,Southern Europe,NO,Norway,Northern Europe,2
+ME,Montenegro,Southeastern Europe,NO,Norway,Northern Europe,0
+NL,Netherlands,Western Europe,NO,Norway,Northern Europe,10
+NO,Norway,Northern Europe,NO,Norway,Northern Europe,8
+PT,Portugal,Southern Europe,NO,Norway,Northern Europe,0
+SM,San Marino,Southern Europe,NO,Norway,Northern Europe,6
+RS,Serbia,Southeastern Europe,NO,Norway,Northern Europe,0
+SI,Slovenia,Southeastern Europe,NO,Norway,Northern Europe,0
+ES,Spain,Southern Europe,NO,Norway,Northern Europe,8
+SE,Sweden,Northern Europe,NO,Norway,Northern Europe,6
+CH,Switzerland,Central Europe,NO,Norway,Northern Europe,3
+UA,Ukraine,Eastern Europe,NO,Norway,Northern Europe,3
+GB,United Kingdom,Western Europe,NO,Norway,Northern Europe,10
+AL,Albania,Southeastern Europe,LU,Luxembourg,Western Europe,4
+AM,Armenia,Caucasus,LU,Luxembourg,Western Europe,5
+AT,Austria,Central Europe,LU,Luxembourg,Western Europe,12
+AZ,Azerbaijan,Caucasus,LU,Luxembourg,Western Europe,2
+BE,Belgium,Western Europe,LU,Luxembourg,Western Europe,1
+HR,Croatia,Southeastern Europe,LU,Luxembourg,Western Europe,3
+CY,Cyprus,Southern Europe,LU,Luxembourg,Western Europe,0
+CZ,Czechia,Central Europe,LU,Luxembourg,Western Europe,13
+DK,Denmark,Northern Europe,LU,Luxembourg,Western Europe,1
+EE,Estonia,Other,LU,Luxembourg,Western Europe,3
+FI,Finland,Northern Europe,LU,Luxembourg,Western Europe,6
+FR,France,Western Europe,LU,Luxembourg,Western Europe,0
+GE,Georgia,Caucasus,LU,Luxembourg,Western Europe,4
+GR,Greece,Southern Europe,LU,Luxembourg,Western Europe,8
+IS,Iceland,Northern Europe,LU,Luxembourg,Western Europe,1
+IE,Ireland,Western Europe,LU,Luxembourg,Western Europe,0
+IL,Israel,Non-Europe,LU,Luxembourg,Western Europe,15
+IT,Italy,Southern Europe,LU,Luxembourg,Western Europe,8
+LV,Latvia,Other,LU,Luxembourg,Western Europe,7
+LT,Lithuania,Other,LU,Luxembourg,Western Europe,13
+LU,Luxembourg,Western Europe,LU,Luxembourg,Western Europe,4
+MT,Malta,Southern Europe,LU,Luxembourg,Western Europe,0
+ME,Montenegro,Southeastern Europe,LU,Luxembourg,Western Europe,0
+NL,Netherlands,Western Europe,LU,Luxembourg,Western Europe,1
+NO,Norway,Northern Europe,LU,Luxembourg,Western Europe,0
+PL,Poland,Central Europe,LU,Luxembourg,Western Europe,5
+PT,Portugal,Southern Europe,LU,Luxembourg,Western Europe,0
+SM,San Marino,Southern Europe,LU,Luxembourg,Western Europe,0
+RS,Serbia,Southeastern Europe,LU,Luxembourg,Western Europe,15
+SI,Slovenia,Southeastern Europe,LU,Luxembourg,Western Europe,0
+ES,Spain,Southern Europe,LU,Luxembourg,Western Europe,3
+SE,Sweden,Northern Europe,LU,Luxembourg,Western Europe,0
+CH,Switzerland,Central Europe,LU,Luxembourg,Western Europe,0
+UA,Ukraine,Eastern Europe,LU,Luxembourg,Western Europe,17
+GB,United Kingdom,Western Europe,LU,Luxembourg,Western Europe,0
+AL,Albania,Southeastern Europe,FI,Finland,Northern Europe,0
+AM,Armenia,Caucasus,FI,Finland,Northern Europe,0
+AT,Austria,Central Europe,FI,Finland,Northern Europe,0
+AZ,Azerbaijan,Caucasus,FI,Finland,Northern Europe,0
+BE,Belgium,Western Europe,FI,Finland,Northern Europe,0
+HR,Croatia,Southeastern Europe,FI,Finland,Northern Europe,0
+CY,Cyprus,Southern Europe,FI,Finland,Northern Europe,0
+CZ,Czechia,Central Europe,FI,Finland,Northern Europe,5
+DK,Denmark,Northern Europe,FI,Finland,Northern Europe,2
+EE,Estonia,Other,FI,Finland,Northern Europe,1
+FI,Finland,Northern Europe,FI,Finland,Northern Europe,1
+FR,France,Western Europe,FI,Finland,Northern Europe,0
+GE,Georgia,Caucasus,FI,Finland,Northern Europe,6
+DE,Germany,Central Europe,FI,Finland,Northern Europe,0
+GR,Greece,Southern Europe,FI,Finland,Northern Europe,0
+IS,Iceland,Northern Europe,FI,Finland,Northern Europe,0
+IE,Ireland,Western Europe,FI,Finland,Northern Europe,8
+IL,Israel,Non-Europe,FI,Finland,Northern Europe,0
+IT,Italy,Southern Europe,FI,Finland,Northern Europe,0
+LV,Latvia,Other,FI,Finland,Northern Europe,17
+LU,Luxembourg,Western Europe,FI,Finland,Northern Europe,4
+MT,Malta,Southern Europe,FI,Finland,Northern Europe,0
+ME,Montenegro,Southeastern Europe,FI,Finland,Northern Europe,3
+NL,Netherlands,Western Europe,FI,Finland,Northern Europe,4
+NO,Norway,Northern Europe,FI,Finland,Northern Europe,4
+PL,Poland,Central Europe,FI,Finland,Northern Europe,12
+PT,Portugal,Southern Europe,FI,Finland,Northern Europe,0
+SM,San Marino,Southern Europe,FI,Finland,Northern Europe,3
+RS,Serbia,Southeastern Europe,FI,Finland,Northern Europe,0
+SI,Slovenia,Southeastern Europe,FI,Finland,Northern Europe,0
+ES,Spain,Southern Europe,FI,Finland,Northern Europe,0
+SE,Sweden,Northern Europe,FI,Finland,Northern Europe,0
+CH,Switzerland,Central Europe,FI,Finland,Northern Europe,0
+UA,Ukraine,Eastern Europe,FI,Finland,Northern Europe,12
+GB,United Kingdom,Western Europe,FI,Finland,Northern Europe,14
+AL,Albania,Southeastern Europe,LV,Latvia,Other,0
+AM,Armenia,Caucasus,LV,Latvia,Other,5
+AT,Austria,Central Europe,LV,Latvia,Other,10
+AZ,Azerbaijan,Caucasus,LV,Latvia,Other,1
+BE,Belgium,Western Europe,LV,Latvia,Other,0
+HR,Croatia,Southeastern Europe,LV,Latvia,Other,0
+CY,Cyprus,Southern Europe,LV,Latvia,Other,0
+CZ,Czechia,Central Europe,LV,Latvia,Other,2
+DK,Denmark,Northern Europe,LV,Latvia,Other,0
+EE,Estonia,Other,LV,Latvia,Other,0
+FI,Finland,Northern Europe,LV,Latvia,Other,7
+FR,France,Western Europe,LV,Latvia,Other,0
+GE,Georgia,Caucasus,LV,Latvia,Other,0
+DE,Germany,Central Europe,LV,Latvia,Other,8
+GR,Greece,Southern Europe,LV,Latvia,Other,0
+IS,Iceland,Northern Europe,LV,Latvia,Other,0
+IE,Ireland,Western Europe,LV,Latvia,Other,6
+IL,Israel,Non-Europe,LV,Latvia,Other,8
+IT,Italy,Southern Europe,LV,Latvia,Other,5
+LV,Latvia,Other,LV,Latvia,Other,5
+LT,Lithuania,Other,LV,Latvia,Other,0
+LU,Luxembourg,Western Europe,LV,Latvia,Other,0
+ME,Montenegro,Southeastern Europe,LV,Latvia,Other,5
+NL,Netherlands,Western Europe,LV,Latvia,Other,0
+NO,Norway,Northern Europe,LV,Latvia,Other,0
+PL,Poland,Central Europe,LV,Latvia,Other,0
+PT,Portugal,Southern Europe,LV,Latvia,Other,0
+SM,San Marino,Southern Europe,LV,Latvia,Other,1
+RS,Serbia,Southeastern Europe,LV,Latvia,Other,1
+SI,Slovenia,Southeastern Europe,LV,Latvia,Other,0
+ES,Spain,Southern Europe,LV,Latvia,Other,5
+SE,Sweden,Northern Europe,LV,Latvia,Other,1
+CH,Switzerland,Central Europe,LV,Latvia,Other,0
+UA,Ukraine,Eastern Europe,LV,Latvia,Other,0
+GB,United Kingdom,Western Europe,LV,Latvia,Other,8
+AL,Albania,Southeastern Europe,PL,Poland,Central Europe,0
+AM,Armenia,Caucasus,PL,Poland,Central Europe,4
+AT,Austria,Central Europe,PL,Poland,Central Europe,0
+AZ,Azerbaijan,Caucasus,PL,Poland,Central Europe,6
+BE,Belgium,Western Europe,PL,Poland,Central Europe,0
+HR,Croatia,Southeastern Europe,PL,Poland,Central Europe,5
+CY,Cyprus,Southern Europe,PL,Poland,Central Europe,5
+CZ,Czechia,Central Europe,PL,Poland,Central Europe,8
+DK,Denmark,Northern Europe,PL,Poland,Central Europe,0
+EE,Estonia,Other,PL,Poland,Central Europe,0
+FI,Finland,Northern Europe,PL,Poland,Central Europe,0
+FR,France,Western Europe,PL,Poland,Central Europe,0
+GE,Georgia,Caucasus,PL,Poland,Central Europe,4
+DE,Germany,Central Europe,PL,Poland,Central Europe,1
+GR,Greece,Southern Europe,PL,Poland,Central Europe,4
+IS,Iceland,Northern Europe,PL,Poland,Central Europe,14
+IE,Ireland,Western Europe,PL,Poland,Central Europe,0
+IL,Israel,Non-Europe,PL,Poland,Central Europe,0
+IT,Italy,Southern Europe,PL,Poland,Central Europe,1
+LV,Latvia,Other,PL,Poland,Central Europe,1
+LT,Lithuania,Other,PL,Poland,Central Europe,2
+LU,Luxembourg,Western Europe,PL,Poland,Central Europe,0
+MT,Malta,Southern Europe,PL,Poland,Central Europe,6
+ME,Montenegro,Southeastern Europe,PL,Poland,Central Europe,0
+NL,Netherlands,Western Europe,PL,Poland,Central Europe,0
+PL,Poland,Central Europe,PL,Poland,Central Europe,5
+PT,Portugal,Southern Europe,PL,Poland,Central Europe,0
+SM,San Marino,Southern Europe,PL,Poland,Central Europe,0
+RS,Serbia,Southeastern Europe,PL,Poland,Central Europe,3
+SI,Slovenia,Southeastern Europe,PL,Poland,Central Europe,4
+ES,Spain,Southern Europe,PL,Poland,Central Europe,2
+SE,Sweden,Northern Europe,PL,Poland,Central Europe,4
+CH,Switzerland,Central Europe,PL,Poland,Central Europe,0
+UA,Ukraine,Eastern Europe,PL,Poland,Central Europe,10
+GB,United Kingdom,Western Europe,PL,Poland,Central Europe,0
+AL,Albania,Southeastern Europe,DE,Germany,Central Europe,0
+AM,Armenia,Caucasus,DE,Germany,Central Europe,0
+AT,Austria,Central Europe,DE,Germany,Central Europe,7
+AZ,Azerbaijan,Caucasus,DE,Germany,Central Europe,0
+BE,Belgium,Western Europe,DE,Germany,Central Europe,0
+HR,Croatia,Southeastern Europe,DE,Germany,Central Europe,0
+CY,Cyprus,Southern Europe,DE,Germany,Central Europe,0
+CZ,Czechia,Central Europe,DE,Germany,Central Europe,10
+DK,Denmark,Northern Europe,DE,Germany,Central Europe,4
+EE,Estonia,Other,DE,Germany,Central Europe,5
+FI,Finland,Northern Europe,DE,Germany,Central Europe,5
+FR,France,Western Europe,DE,Germany,Central Europe,0
+GE,Georgia,Caucasus,DE,Germany,Central Europe,0
+DE,Germany,Central Europe,DE,Germany,Central Europe,0
+GR,Greece,Southern Europe,DE,Germany,Central Europe,0
+IS,Iceland,Northern Europe,DE,Germany,Central Europe,5
+IE,Ireland,Western Europe,DE,Germany,Central Europe,2
+IL,Israel,Non-Europe,DE,Germany,Central Europe,0
+IT,Italy,Southern Europe,DE,Germany,Central Europe,12
+LV,Latvia,Other,DE,Germany,Central Europe,0
+LT,Lithuania,Other,DE,Germany,Central Europe,0
+LU,Luxembourg,Western Europe,DE,Germany,Central Europe,6
+MT,Malta,Southern Europe,DE,Germany,Central Europe,0
+ME,Montenegro,Southeastern Europe,DE,Germany,Central Europe,0
+NL,Netherlands,Western Europe,DE,Germany,Central Europe,0
+NO,Norway,Northern Europe,DE,Germany,Central Europe,7
+PL,Poland,Central Europe,DE,Germany,Central Europe,1
+PT,Portugal,Southern Europe,DE,Germany,Central Europe,2
+SM,San Marino,Southern Europe,DE,Germany,Central Europe,2
+RS,Serbia,Southeastern Europe,DE,Germany,Central Europe,0
+SI,Slovenia,Southeastern Europe,DE,Germany,Central Europe,0
+ES,Spain,Southern Europe,DE,Germany,Central Europe,6
+SE,Sweden,Northern Europe,DE,Germany,Central Europe,0
+CH,Switzerland,Central Europe,DE,Germany,Central Europe,4
+UA,Ukraine,Eastern Europe,DE,Germany,Central Europe,10
+AL,Albania,Southeastern Europe,GB,United Kingdom,Western Europe,0
+AT,Austria,Central Europe,GB,United Kingdom,Western Europe,0
+AZ,Azerbaijan,Caucasus,GB,United Kingdom,Western Europe,0
+BE,Belgium,Western Europe,GB,United Kingdom,Western Europe,0
+HR,Croatia,Southeastern Europe,GB,United Kingdom,Western Europe,0
+CY,Cyprus,Southern Europe,GB,United Kingdom,Western Europe,2
+CZ,Czechia,Central Europe,GB,United Kingdom,Western Europe,0
+DK,Denmark,Northern Europe,GB,United Kingdom,Western Europe,1
+EE,Estonia,Other,GB,United Kingdom,Western Europe,0
+FI,Finland,Northern Europe,GB,United Kingdom,Western Europe,0
+FR,France,Western Europe,GB,United Kingdom,Western Europe,18
+GE,Georgia,Caucasus,GB,United Kingdom,Western Europe,15
+DE,Germany,Central Europe,GB,United Kingdom,Western Europe,0
+GR,Greece,Southern Europe,GB,United Kingdom,Western Europe,5
+IS,Iceland,Northern Europe,GB,United Kingdom,Western Europe,0
+IE,Ireland,Western Europe,GB,United Kingdom,Western Europe,1
+IL,Israel,Non-Europe,GB,United Kingdom,Western Europe,11
+IT,Italy,Southern Europe,GB,United Kingdom,Western Europe,0
+LV,Latvia,Other,GB,United Kingdom,Western Europe,4
+LT,Lithuania,Other,GB,United Kingdom,Western Europe,0
+LU,Luxembourg,Western Europe,GB,United Kingdom,Western Europe,0
+MT,Malta,Southern Europe,GB,United Kingdom,Western Europe,12
+ME,Montenegro,Southeastern Europe,GB,United Kingdom,Western Europe,1
+NL,Netherlands,Western Europe,GB,United Kingdom,Western Europe,0
+NO,Norway,Northern Europe,GB,United Kingdom,Western Europe,0
+PL,Poland,Central Europe,GB,United Kingdom,Western Europe,0
+PT,Portugal,Southern Europe,GB,United Kingdom,Western Europe,0
+SM,San Marino,Southern Europe,GB,United Kingdom,Western Europe,0
+RS,Serbia,Southeastern Europe,GB,United Kingdom,Western Europe,2
+SI,Slovenia,Southeastern Europe,GB,United Kingdom,Western Europe,0
+ES,Spain,Southern Europe,GB,United Kingdom,Western Europe,0
+SE,Sweden,Northern Europe,GB,United Kingdom,Western Europe,0
+CH,Switzerland,Central Europe,GB,United Kingdom,Western Europe,0
+UA,Ukraine,Eastern Europe,GB,United Kingdom,Western Europe,0
+GB,United Kingdom,Western Europe,GB,United Kingdom,Western Europe,0
+AL,Albania,Southeastern Europe,AM,Armenia,Caucasus,1
+AM,Armenia,Caucasus,AM,Armenia,Caucasus,0
+AT,Austria,Central Europe,AM,Armenia,Caucasus,0
+AZ,Azerbaijan,Caucasus,AM,Armenia,Caucasus,6
+BE,Belgium,Western Europe,AM,Armenia,Caucasus,0
+HR,Croatia,Southeastern Europe,AM,Armenia,Caucasus,0
+CY,Cyprus,Southern Europe,AM,Armenia,Caucasus,0
+CZ,Czechia,Central Europe,AM,Armenia,Caucasus,4
+DK,Denmark,Northern Europe,AM,Armenia,Caucasus,0
+EE,Estonia,Other,AM,Armenia,Caucasus,0
+FI,Finland,Northern Europe,AM,Armenia,Caucasus,0
+FR,France,Western Europe,AM,Armenia,Caucasus,5
+GE,Georgia,Caucasus,AM,Armenia,Caucasus,0
+DE,Germany,Central Europe,AM,Armenia,Caucasus,0
+GR,Greece,Southern Europe,AM,Armenia,Caucasus,0
+IS,Iceland,Northern Europe,AM,Armenia,Caucasus,0
+IE,Ireland,Western Europe,AM,Armenia,Caucasus,0
+IL,Israel,Non-Europe,AM,Armenia,Caucasus,0
+IT,Italy,Southern Europe,AM,Armenia,Caucasus,0
+LV,Latvia,Other,AM,Armenia,Caucasus,0
+LT,Lithuania,Other,AM,Armenia,Caucasus,6
+LU,Luxembourg,Western Europe,AM,Armenia,Caucasus,8
+MT,Malta,Southern Europe,AM,Armenia,Caucasus,0
+ME,Montenegro,Southeastern Europe,AM,Armenia,Caucasus,0
+NL,Netherlands,Western Europe,AM,Armenia,Caucasus,7
+NO,Norway,Northern Europe,AM,Armenia,Caucasus,0
+PL,Poland,Central Europe,AM,Armenia,Caucasus,0
+SM,San Marino,Southern Europe,AM,Armenia,Caucasus,6
+RS,Serbia,Southeastern Europe,AM,Armenia,Caucasus,0
+SI,Slovenia,Southeastern Europe,AM,Armenia,Caucasus,1
+ES,Spain,Southern Europe,AM,Armenia,Caucasus,0
+SE,Sweden,Northern Europe,AM,Armenia,Caucasus,0
+CH,Switzerland,Central Europe,AM,Armenia,Caucasus,2
+UA,Ukraine,Eastern Europe,AM,Armenia,Caucasus,4
+GB,United Kingdom,Western Europe,AM,Armenia,Caucasus,0
+AL,Albania,Southeastern Europe,LT,Lithuania,Other,8
+AM,Armenia,Caucasus,LT,Lithuania,Other,0
+AT,Austria,Central Europe,LT,Lithuania,Other,1
+AZ,Azerbaijan,Caucasus,LT,Lithuania,Other,0
+BE,Belgium,Western Europe,LT,Lithuania,Other,0
+HR,Croatia,Southeastern Europe,LT,Lithuania,Other,0
+CY,Cyprus,Southern Europe,LT,Lithuania,Other,0
+CZ,Czechia,Central Europe,LT,Lithuania,Other,0
+DK,Denmark,Northern Europe,LT,Lithuania,Other,0
+EE,Estonia,Other,LT,Lithuania,Other,0
+FI,Finland,Northern Europe,LT,Lithuania,Other,0
+FR,France,Western Europe,LT,Lithuania,Other,1
+GE,Georgia,Caucasus,LT,Lithuania,Other,0
+DE,Germany,Central Europe,LT,Lithuania,Other,0
+GR,Greece,Southern Europe,LT,Lithuania,Other,0
+IS,Iceland,Northern Europe,LT,Lithuania,Other,0
+IE,Ireland,Western Europe,LT,Lithuania,Other,0
+IL,Israel,Non-Europe,LT,Lithuania,Other,5
+IT,Italy,Southern Europe,LT,Lithuania,Other,0
+LV,Latvia,Other,LT,Lithuania,Other,3
+LT,Lithuania,Other,LT,Lithuania,Other,0
+MT,Malta,Southern Europe,LT,Lithuania,Other,0
+ME,Montenegro,Southeastern Europe,LT,Lithuania,Other,12
+NL,Netherlands,Western Europe,LT,Lithuania,Other,6
+NO,Norway,Northern Europe,LT,Lithuania,Other,0
+PL,Poland,Central Europe,LT,Lithuania,Other,0
+PT,Portugal,Southern Europe,LT,Lithuania,Other,0
+SM,San Marino,Southern Europe,LT,Lithuania,Other,0
+RS,Serbia,Southeastern Europe,LT,Lithuania,Other,0
+SI,Slovenia,Southeastern Europe,LT,Lithuania,Other,4
+ES,Spain,Southern Europe,LT,Lithuania,Other,0
+SE,Sweden,Northern Europe,LT,Lithuania,Other,0
+CH,Switzerland,Central Europe,LT,Lithuania,Other,0
+UA,Ukraine,Eastern Europe,LT,Lithuania,Other,3
+GB,United Kingdom,Western Europe,LT,Lithuania,Other,4
+AL,Albania,Southeastern Europe,ES,Spain,Southern Europe,0
+AM,Armenia,Caucasus,ES,Spain,Southern Europe,0
+AT,Austria,Central Europe,ES,Spain,Southern Europe,8
+AZ,Azerbaijan,Caucasus,ES,Spain,Southern Europe,0
+BE,Belgium,Western Europe,ES,Spain,Southern Europe,0
+HR,Croatia,Southeastern Europe,ES,Spain,Southern Europe,0
+CY,Cyprus,Southern Europe,ES,Spain,Southern Europe,0
+CZ,Czechia,Central Europe,ES,Spain,Southern Europe,1
+EE,Estonia,Other,ES,Spain,Southern Europe,0
+FI,Finland,Northern Europe,ES,Spain,Southern Europe,0
+FR,France,Western Europe,ES,Spain,Southern Europe,0
+GE,Georgia,Caucasus,ES,Spain,Southern Europe,10
+DE,Germany,Central Europe,ES,Spain,Southern Europe,0
+GR,Greece,Southern Europe,ES,Spain,Southern Europe,0
+IS,Iceland,Northern Europe,ES,Spain,Southern Europe,2
+IE,Ireland,Western Europe,ES,Spain,Southern Europe,0
+IL,Israel,Non-Europe,ES,Spain,Southern Europe,0
+IT,Italy,Southern Europe,ES,Spain,Southern Europe,7
+LV,Latvia,Other,ES,Spain,Southern Europe,0
+LT,Lithuania,Other,ES,Spain,Southern Europe,0
+LU,Luxembourg,Western Europe,ES,Spain,Southern Europe,0
+MT,Malta,Southern Europe,ES,Spain,Southern Europe,0
+ME,Montenegro,Southeastern Europe,ES,Spain,Southern Europe,0
+NL,Netherlands,Western Europe,ES,Spain,Southern Europe,0
+NO,Norway,Northern Europe,ES,Spain,Southern Europe,0
+PL,Poland,Central Europe,ES,Spain,Southern Europe,0
+PT,Portugal,Southern Europe,ES,Spain,Southern Europe,0
+SM,San Marino,Southern Europe,ES,Spain,Southern Europe,0
+RS,Serbia,Southeastern Europe,ES,Spain,Southern Europe,5
+SI,Slovenia,Southeastern Europe,ES,Spain,Southern Europe,0
+ES,Spain,Southern Europe,ES,Spain,Southern Europe,0
+SE,Sweden,Northern Europe,ES,Spain,Southern Europe,0
+CH,Switzerland,Central Europe,ES,Spain,Southern Europe,0
+UA,Ukraine,Eastern Europe,ES,Spain,Southern Europe,0
+GB,United Kingdom,Western Europe,ES,Spain,Southern Europe,10
+AL,Albania,Southeastern Europe,NL,Netherlands,Western Europe,10
+AM,Armenia,Caucasus,NL,Netherlands,Western Europe,0
+AT,Austria,Central Europe,NL,Netherlands,Western Europe,0
+AZ,Azerbaijan,Caucasus,NL,Netherlands,Western Europe,5
+BE,Belgium,Western Europe,NL,Netherlands,Western Europe,0
+HR,Croatia,Southeastern Europe,NL,Netherlands,Western Europe,0
+CY,Cyprus,Southern Europe,NL,Netherlands,Western Europe,0
+CZ,Czechia,Central Europe,NL,Netherlands,Western Europe,0
+DK,Denmark,Northern Europe,NL,Netherlands,Western Europe,0
+EE,Estonia,Other,NL,Netherlands,Western Europe,0
+FI,Finland,Northern Europe,NL,Netherlands,Western Europe,0
+FR,France,Western Europe,NL,Netherlands,Western Europe,5
+GE,Georgia,Caucasus,NL,Netherlands,Western Europe,0
+DE,Germany,Central Europe,NL,Netherlands,Western Europe,0
+GR,Greece,Southern Europe,NL,Netherlands,Western Europe,0
+IS,Iceland,Northern Europe,NL,Netherlands,Western Europe,0
+IE,Ireland,Western Europe,NL,Netherlands,Western Europe,1
+IL,Israel,Non-Europe,NL,Netherlands,Western Europe,0
+IT,Italy,Southern Europe,NL,Netherlands,Western Europe,0
+LV,Latvia,Other,NL,Netherlands,Western Europe,0
+LT,Lithuania,Other,NL,Netherlands,Western Europe,0
+LU,Luxembourg,Western Europe,NL,Netherlands,Western Europe,0
+MT,Malta,Southern Europe,NL,Netherlands,Western Europe,5
+ME,Montenegro,Southeastern Europe,NL,Netherlands,Western Europe,0
+NL,Netherlands,Western Europe,NL,Netherlands,Western Europe,0
+NO,Norway,Northern Europe,NL,Netherlands,Western Europe,0
+PL,Poland,Central Europe,NL,Netherlands,Western Europe,0
+PT,Portugal,Southern Europe,NL,Netherlands,Western Europe,6
+SM,San Marino,Southern Europe,NL,Netherlands,Western Europe,0
+RS,Serbia,Southeastern Europe,NL,Netherlands,Western Europe,0
+SI,Slovenia,Southeastern Europe,NL,Netherlands,Western Europe,0
+SE,Sweden,Northern Europe,NL,Netherlands,Western Europe,2
+CH,Switzerland,Central Europe,NL,Netherlands,Western Europe,0
+UA,Ukraine,Eastern Europe,NL,Netherlands,Western Europe,0
+GB,United Kingdom,Western Europe,NL,Netherlands,Western Europe,0
+AL,Albania,Southeastern Europe,SM,San Marino,Southern Europe,0
+AM,Armenia,Caucasus,SM,San Marino,Southern Europe,0
+AT,Austria,Central Europe,SM,San Marino,Southern Europe,1
+AZ,Azerbaijan,Caucasus,SM,San Marino,Southern Europe,0
+BE,Belgium,Western Europe,SM,San Marino,Southern Europe,0
+HR,Croatia,Southeastern Europe,SM,San Marino,Southern Europe,1
+CY,Cyprus,Southern Europe,SM,San Marino,Southern Europe,0
+CZ,Czechia,Central Europe,SM,San Marino,Southern Europe,0
+DK,Denmark,Northern Europe,SM,San Marino,Southern Europe,10
+EE,Estonia,Other,SM,San Marino,Southern Europe,5
+FI,Finland,Northern Europe,SM,San Marino,Southern Europe,6
+FR,France,Western Europe,SM,San Marino,Southern Europe,0
+GE,Georgia,Caucasus,SM,San Marino,Southern Europe,0
+DE,Germany,Central Europe,SM,San Marino,Southern Europe,1
+GR,Greece,Southern Europe,SM,San Marino,Southern Europe,0
+IE,Ireland,Western Europe,SM,San Marino,Southern Europe,0
+IL,Israel,Non-Europe,SM,San Marino,Southern Europe,0
+IT,Italy,Southern Europe,SM,San Marino,Southern Europe,0
+LV,Latvia,Other,SM,San Marino,Southern Europe,0
+LT,Lithuania,Other,SM,San Marino,Southern Europe,0
+LU,Luxembourg,Western Europe,SM,San Marino,Southern Europe,0
+MT,Malta,Southern Europe,SM,San Marino,Southern Europe,0
+ME,Montenegro,Southeastern Europe,SM,San Marino,Southern Europe,0
+NL,Netherlands,Western Europe,SM,San Marino,Southern Europe,0
+NO,Norway,Northern Europe,SM,San Marino,Southern Europe,3
+PL,Poland,Central Europe,SM,San Marino,Southern Europe,0
+PT,Portugal,Southern Europe,SM,San Marino,Southern Europe,0
+SM,San Marino,Southern Europe,SM,San Marino,Southern Europe,0
+RS,Serbia,Southeastern Europe,SM,San Marino,Southern Europe,0
+SI,Slovenia,Southeastern Europe,SM,San Marino,Southern Europe,1
+ES,Spain,Southern Europe,SM,San Marino,Southern Europe,0
+SE,Sweden,Northern Europe,SM,San Marino,Southern Europe,5
+CH,Switzerland,Central Europe,SM,San Marino,Southern Europe,0
+UA,Ukraine,Eastern Europe,SM,San Marino,Southern Europe,0
+GB,United Kingdom,Western Europe,SM,San Marino,Southern Europe,0
+AL,Albania,Southeastern Europe,IS,Iceland,Northern Europe,5
+AM,Armenia,Caucasus,IS,Iceland,Northern Europe,0
+AT,Austria,Central Europe,IS,Iceland,Northern Europe,0
+AZ,Azerbaijan,Caucasus,IS,Iceland,Northern Europe,0
+BE,Belgium,Western Europe,IS,Iceland,Northern Europe,0
+HR,Croatia,Southeastern Europe,IS,Iceland,Northern Europe,0
+CY,Cyprus,Southern Europe,IS,Iceland,Northern Europe,1
+CZ,Czechia,Central Europe,IS,Iceland,Northern Europe,0
+DK,Denmark,Northern Europe,IS,Iceland,Northern Europe,0
+EE,Estonia,Other,IS,Iceland,Northern Europe,0
+FI,Finland,Northern Europe,IS,Iceland,Northern Europe,0
+FR,France,Western Europe,IS,Iceland,Northern Europe,0
+GE,Georgia,Caucasus,IS,Iceland,Northern Europe,0
+DE,Germany,Central Europe,IS,Iceland,Northern Europe,0
+GR,Greece,Southern Europe,IS,Iceland,Northern Europe,0
+IS,Iceland,Northern Europe,IS,Iceland,Northern Europe,0
+IE,Ireland,Western Europe,IS,Iceland,Northern Europe,0
+IL,Israel,Non-Europe,IS,Iceland,Northern Europe,0
+IT,Italy,Southern Europe,IS,Iceland,Northern Europe,18
+LV,Latvia,Other,IS,Iceland,Northern Europe,0
+LT,Lithuania,Other,IS,Iceland,Northern Europe,0
+LU,Luxembourg,Western Europe,IS,Iceland,Northern Europe,0
+MT,Malta,Southern Europe,IS,Iceland,Northern Europe,3
+ME,Montenegro,Southeastern Europe,IS,Iceland,Northern Europe,0
+NL,Netherlands,Western Europe,IS,Iceland,Northern Europe,0
+NO,Norway,Northern Europe,IS,Iceland,Northern Europe,0
+PL,Poland,Central Europe,IS,Iceland,Northern Europe,0
+PT,Portugal,Southern Europe,IS,Iceland,Northern Europe,0
+RS,Serbia,Southeastern Europe,IS,Iceland,Northern Europe,0
+SI,Slovenia,Southeastern Europe,IS,Iceland,Northern Europe,0
+ES,Spain,Southern Europe,IS,Iceland,Northern Europe,0
+SE,Sweden,Northern Europe,IS,Iceland,Northern Europe,0
+CH,Switzerland,Central Europe,IS,Iceland,Northern Europe,0
+UA,Ukraine,Eastern Europe,IS,Iceland,Northern Europe,0
+GB,United Kingdom,Western Europe,IS,Iceland,Northern Europe,0

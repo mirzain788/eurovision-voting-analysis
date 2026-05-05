@@ -1,0 +1,80 @@
+from_block,to_block,total_points,number_of_vote_links
+Southern Europe,Southern Europe,177,40
+Southern Europe,Central Europe,173,28
+Western Europe,Northern Europe,162,30
+Northern Europe,Northern Europe,146,24
+Northern Europe,Central Europe,138,19
+Central Europe,Southern Europe,136,30
+Southeastern Europe,Southern Europe,135,30
+Southeastern Europe,Central Europe,127,20
+Northern Europe,Southern Europe,126,27
+Western Europe,Southern Europe,122,35
+Western Europe,Central Europe,106,23
+Southern Europe,Western Europe,106,27
+Central Europe,Central Europe,104,18
+Central Europe,Northern Europe,96,24
+Southeastern Europe,Other,91,15
+Southern Europe,Northern Europe,90,34
+Western Europe,Non-Europe,90,6
+Other,Northern Europe,88,13
+Southern Europe,Other,83,20
+Other,Southern Europe,81,18
+Caucasus,Southern Europe,76,18
+Southern Europe,Non-Europe,70,7
+Southeastern Europe,Western Europe,70,20
+Central Europe,Western Europe,69,19
+Western Europe,Western Europe,69,23
+Western Europe,Other,68,17
+Other,Central Europe,63,12
+Central Europe,Other,59,15
+Southeastern Europe,Northern Europe,56,25
+Caucasus,Central Europe,56,12
+Caucasus,Western Europe,55,11
+Northern Europe,Other,55,15
+Southern Europe,Eastern Europe,54,7
+Southern Europe,Southeastern Europe,53,7
+Northern Europe,Non-Europe,49,5
+Central Europe,Non-Europe,44,5
+Southeastern Europe,Southeastern Europe,44,4
+Caucasus,Other,43,9
+Western Europe,Southeastern Europe,42,6
+Other,Western Europe,39,12
+Other,Other,38,8
+Central Europe,Southeastern Europe,38,5
+Caucasus,Northern Europe,35,15
+Eastern Europe,Central Europe,34,4
+Southeastern Europe,Non-Europe,33,5
+Eastern Europe,Northern Europe,33,5
+Caucasus,Eastern Europe,32,3
+Caucasus,Non-Europe,32,3
+Northern Europe,Western Europe,32,20
+Non-Europe,Western Europe,30,4
+Central Europe,Eastern Europe,28,5
+Non-Europe,Southern Europe,23,6
+Non-Europe,Other,23,3
+Southeastern Europe,Eastern Europe,22,5
+Other,Eastern Europe,21,3
+Northern Europe,Eastern Europe,20,5
+Western Europe,Caucasus,20,6
+Eastern Europe,Western Europe,17,4
+Western Europe,Eastern Europe,17,6
+Non-Europe,Eastern Europe,16,1
+Eastern Europe,Southern Europe,15,6
+Northern Europe,Southeastern Europe,14,5
+Non-Europe,Central Europe,14,4
+Caucasus,Southeastern Europe,13,3
+Other,Non-Europe,12,3
+Eastern Europe,Other,10,3
+Non-Europe,Northern Europe,10,5
+Central Europe,Caucasus,6,5
+Caucasus,Caucasus,6,3
+Other,Caucasus,6,3
+Southern Europe,Caucasus,6,6
+Eastern Europe,Caucasus,4,1
+Eastern Europe,Non-Europe,3,1
+Southeastern Europe,Caucasus,2,5
+Eastern Europe,Southeastern Europe,0,1
+Northern Europe,Caucasus,0,5
+Non-Europe,Southeastern Europe,0,1
+Non-Europe,Caucasus,0,1
+Other,Southeastern Europe,0,3

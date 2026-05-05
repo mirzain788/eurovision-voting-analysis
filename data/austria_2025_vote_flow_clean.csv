@@ -1,0 +1,36 @@
+source,source_name,target,target_name,points,direction
+AL,Albania,AT,Austria,13,to_austria
+AM,Armenia,AT,Austria,15,to_austria
+AZ,Azerbaijan,AT,Austria,10,to_austria
+BE,Belgium,AT,Austria,15,to_austria
+HR,Croatia,AT,Austria,15,to_austria
+CY,Cyprus,AT,Austria,13,to_austria
+CZ,Czechia,AT,Austria,4,to_austria
+DK,Denmark,AT,Austria,8,to_austria
+EE,Estonia,AT,Austria,7,to_austria
+FI,Finland,AT,Austria,19,to_austria
+FR,France,AT,Austria,6,to_austria
+GE,Georgia,AT,Austria,5,to_austria
+DE,Germany,AT,Austria,18,to_austria
+GR,Greece,AT,Austria,20,to_austria
+IS,Iceland,AT,Austria,11,to_austria
+IE,Ireland,AT,Austria,16,to_austria
+IL,Israel,AT,Austria,14,to_austria
+IT,Italy,AT,Austria,4,to_austria
+LV,Latvia,AT,Austria,16,to_austria
+LT,Lithuania,AT,Austria,9,to_austria
+LU,Luxembourg,AT,Austria,10,to_austria
+MT,Malta,AT,Austria,17,to_austria
+ME,Montenegro,AT,Austria,11,to_austria
+NL,Netherlands,AT,Austria,15,to_austria
+NO,Norway,AT,Austria,13,to_austria
+PL,Poland,AT,Austria,14,to_austria
+PT,Portugal,AT,Austria,13,to_austria
+SM,San Marino,AT,Austria,5,to_austria
+RS,Serbia,AT,Austria,18,to_austria
+SI,Slovenia,AT,Austria,20,to_austria
+ES,Spain,AT,Austria,11,to_austria
+SE,Sweden,AT,Austria,12,to_austria
+CH,Switzerland,AT,Austria,13,to_austria
+UA,Ukraine,AT,Austria,7,to_austria
+GB,United Kingdom,AT,Austria,8,to_austria

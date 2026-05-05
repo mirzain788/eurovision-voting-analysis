@@ -1,0 +1,10 @@
+from_block,to_block,points
+Southern Europe,Central Europe,83
+Southeastern Europe,Central Europe,77
+Western Europe,Central Europe,70
+Northern Europe,Central Europe,63
+Central Europe,Central Europe,49
+Other,Central Europe,32
+Caucasus,Central Europe,30
+Non-Europe,Central Europe,14
+Eastern Europe,Central Europe,7

@@ -1,0 +1,476 @@
+[
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Southern Europe",
+    "total_points":177,
+    "number_of_vote_links":40
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Central Europe",
+    "total_points":173,
+    "number_of_vote_links":28
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Northern Europe",
+    "total_points":162,
+    "number_of_vote_links":30
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Northern Europe",
+    "total_points":146,
+    "number_of_vote_links":24
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Central Europe",
+    "total_points":138,
+    "number_of_vote_links":19
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Southern Europe",
+    "total_points":136,
+    "number_of_vote_links":30
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Southern Europe",
+    "total_points":135,
+    "number_of_vote_links":30
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Central Europe",
+    "total_points":127,
+    "number_of_vote_links":20
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Southern Europe",
+    "total_points":126,
+    "number_of_vote_links":27
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Southern Europe",
+    "total_points":122,
+    "number_of_vote_links":35
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Central Europe",
+    "total_points":106,
+    "number_of_vote_links":23
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Western Europe",
+    "total_points":106,
+    "number_of_vote_links":27
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Central Europe",
+    "total_points":104,
+    "number_of_vote_links":18
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Northern Europe",
+    "total_points":96,
+    "number_of_vote_links":24
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Other",
+    "total_points":91,
+    "number_of_vote_links":15
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Northern Europe",
+    "total_points":90,
+    "number_of_vote_links":34
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Non-Europe",
+    "total_points":90,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Northern Europe",
+    "total_points":88,
+    "number_of_vote_links":13
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Other",
+    "total_points":83,
+    "number_of_vote_links":20
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Southern Europe",
+    "total_points":81,
+    "number_of_vote_links":18
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Southern Europe",
+    "total_points":76,
+    "number_of_vote_links":18
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Non-Europe",
+    "total_points":70,
+    "number_of_vote_links":7
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Western Europe",
+    "total_points":70,
+    "number_of_vote_links":20
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Western Europe",
+    "total_points":69,
+    "number_of_vote_links":19
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Western Europe",
+    "total_points":69,
+    "number_of_vote_links":23
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Other",
+    "total_points":68,
+    "number_of_vote_links":17
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Central Europe",
+    "total_points":63,
+    "number_of_vote_links":12
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Other",
+    "total_points":59,
+    "number_of_vote_links":15
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Northern Europe",
+    "total_points":56,
+    "number_of_vote_links":25
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Central Europe",
+    "total_points":56,
+    "number_of_vote_links":12
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Western Europe",
+    "total_points":55,
+    "number_of_vote_links":11
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Other",
+    "total_points":55,
+    "number_of_vote_links":15
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Eastern Europe",
+    "total_points":54,
+    "number_of_vote_links":7
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":53,
+    "number_of_vote_links":7
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Non-Europe",
+    "total_points":49,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Non-Europe",
+    "total_points":44,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":44,
+    "number_of_vote_links":4
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Other",
+    "total_points":43,
+    "number_of_vote_links":9
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":42,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Western Europe",
+    "total_points":39,
+    "number_of_vote_links":12
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Other",
+    "total_points":38,
+    "number_of_vote_links":8
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":38,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Northern Europe",
+    "total_points":35,
+    "number_of_vote_links":15
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Central Europe",
+    "total_points":34,
+    "number_of_vote_links":4
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Non-Europe",
+    "total_points":33,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Northern Europe",
+    "total_points":33,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Eastern Europe",
+    "total_points":32,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Non-Europe",
+    "total_points":32,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Western Europe",
+    "total_points":32,
+    "number_of_vote_links":20
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Western Europe",
+    "total_points":30,
+    "number_of_vote_links":4
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Eastern Europe",
+    "total_points":28,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Southern Europe",
+    "total_points":23,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Other",
+    "total_points":23,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Eastern Europe",
+    "total_points":22,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Eastern Europe",
+    "total_points":21,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Eastern Europe",
+    "total_points":20,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Caucasus",
+    "total_points":20,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Western Europe",
+    "total_points":17,
+    "number_of_vote_links":4
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Eastern Europe",
+    "total_points":17,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Eastern Europe",
+    "total_points":16,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Southern Europe",
+    "total_points":15,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":14,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Central Europe",
+    "total_points":14,
+    "number_of_vote_links":4
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Southeastern Europe",
+    "total_points":13,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Non-Europe",
+    "total_points":12,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Other",
+    "total_points":10,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Northern Europe",
+    "total_points":10,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Caucasus",
+    "total_points":6,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Caucasus",
+    "total_points":6,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Caucasus",
+    "total_points":6,
+    "number_of_vote_links":3
+  },
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Caucasus",
+    "total_points":6,
+    "number_of_vote_links":6
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Caucasus",
+    "total_points":4,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Non-Europe",
+    "total_points":3,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Caucasus",
+    "total_points":2,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":0,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Caucasus",
+    "total_points":0,
+    "number_of_vote_links":5
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Southeastern Europe",
+    "total_points":0,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Caucasus",
+    "total_points":0,
+    "number_of_vote_links":1
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Southeastern Europe",
+    "total_points":0,
+    "number_of_vote_links":3
+  }
+]

@@ -1,0 +1,47 @@
+[
+  {
+    "from_block":"Southern Europe",
+    "to_block":"Central Europe",
+    "points":83
+  },
+  {
+    "from_block":"Southeastern Europe",
+    "to_block":"Central Europe",
+    "points":77
+  },
+  {
+    "from_block":"Western Europe",
+    "to_block":"Central Europe",
+    "points":70
+  },
+  {
+    "from_block":"Northern Europe",
+    "to_block":"Central Europe",
+    "points":63
+  },
+  {
+    "from_block":"Central Europe",
+    "to_block":"Central Europe",
+    "points":49
+  },
+  {
+    "from_block":"Other",
+    "to_block":"Central Europe",
+    "points":32
+  },
+  {
+    "from_block":"Caucasus",
+    "to_block":"Central Europe",
+    "points":30
+  },
+  {
+    "from_block":"Non-Europe",
+    "to_block":"Central Europe",
+    "points":14
+  },
+  {
+    "from_block":"Eastern Europe",
+    "to_block":"Central Europe",
+    "points":7
+  }
+]
